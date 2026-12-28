@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dynox Stłuczka &amp; Oświadczenie</string>
+    <string name="nav_sos">SOS</string>
+    <string name="nav_statement">Oświadczenie</string>
+    <string name="nav_sketch">Szkic</string>
+    <string name="nav_more">Więcej</string>
+
+    <!-- SOS Screen -->
+    <string name="sos_title">Stłuczka &amp; SOS</string>
+    <string name="sos_subtitle">Zachowaj spokój — instrukcja krok po kroku offline</string>
+    <string name="sos_emergency_title">Ktoś jest ranny lub jest spór o winę?</string>
+    <string name="sos_emergency_body">Nie podpisuj oświadczenia. Zabezpiecz miejsce zdarzenia i od razu zadzwoń pod 112.</string>
+    <string name="sos_dial_112">Zadzwoń 112</string>
+    <string name="sos_numbers_line">UE: 112 · PL: 997 Policja / 998 Straż / 999 Pogotowie · DE: 110 / 112</string>
+    <string name="sos_checklist_title">Checklista (%1$d / %2$d)</string>
+    <string name="sos_check_ufg">Sprawdź OC sprawcy (UFG)</string>
+    <string name="sos_go_statement">Wypełnij oświadczenie PDF</string>
+
+    <!-- Statement Screen -->
+    <string name="stmt_title">Oświadczenie PDF</string>
+    <string name="stmt_subtitle">Gotowy druk A4 (PL, PL/DE, PL/EN) — 100% offline</string>
+    <string name="stmt_sample">Przykład</string>
+    <string name="stmt_clear">Wyczyść</string>
+    <string name="stmt_clear_title">Wyczyścić szkic?</string>
+    <string name="stmt_clear_body">Wszystkie wpisane dane kierowców, pojazdów i uszkodzeń zostaną usunięte.</string>
+    <string name="stmt_confirm_clear">Wyczyść</string>
+    <string name="stmt_cancel">Anuluj</string>
+    <string name="stmt_scene_title">Data, godzina i miejsce</string>
+    <string name="stmt_date">Data (RRRR-MM-DD)</string>
+    <string name="stmt_time">Godzina (HH:mm)</string>
+    <string name="stmt_location">Miejsce (miasto, ulica, pas)</string>
+    <string name="stmt_culprit_title">Sprawca kolizji (Pojazd A)</string>
+    <string name="stmt_victim_title">Poszkodowany (Pojazd B)</string>
+    <string name="stmt_scan_doc">Skanuj polisę / dowód</string>
+    <string name="stmt_scan_camera">Aparat</string>
+    <string name="stmt_scan_gallery">Galeria</string>
+    <string name="stmt_scanning">Odczytuję dokument offline…</string>
+    <string name="stmt_scan_found">Uzupełniono %1$d pól offline — sprawdź poprawność.</string>
+    <string name="stmt_scan_none">Nie znaleziono danych. Spróbuj lepszego światła lub wpisz ręcznie.</string>
+    <string name="stmt_apply_profile">Wstaw moje dane</string>
+    <string name="stmt_full_name">Imię i nazwisko</string>
+    <string name="stmt_phone">Telefon</string>
+    <string name="stmt_address">Adres</string>
+    <string name="stmt_license">Nr prawa jazdy / dowodu</string>
+    <string name="stmt_vehicle">Pojazd (marka i model)</string>
+    <string name="stmt_plate">Nr rejestracyjny</string>
+    <string name="stmt_vin">VIN (opcjonalnie)</string>
+    <string name="stmt_insurer">Ubezpieczyciel (np. PZU, Warta)</string>
+    <string name="stmt_policy">Nr polisy OC</string>
+    <string name="stmt_policy_valid">Ważna do</string>
+    <string name="stmt_damage_title">Uszkodzenia i okoliczności</string>
+    <string name="stmt_circumstances">Opisz przebieg kolizji</string>
+    <string name="stmt_witness_name">Świadek — imię i nazwisko</string>
+    <string name="stmt_witness_phone">Telefon świadka</string>
+    <string name="stmt_police_called">Wezwano Policję na miejsce</string>
+    <string name="stmt_export_pdf">Generuj oświadczenie PDF A4</string>
+    <string name="stmt_open_pdf">Otwórz PDF</string>
+    <string name="stmt_share_pdf">Udostępnij PDF</string>
+    <string name="stmt_pdf_ok">Gotowy PDF: %1$s</string>
+    <string name="stmt_pdf_err">Nie udało się wygenerować PDF. Spróbuj ponownie.</string>
+
+    <!-- Sketch Screen -->
+    <string name="sketch_title">Szkic sytuacyjny</string>
+    <string name="sketch_subtitle">Przesuń auta A/B lub narysuj strzałkę — trafi do PDF</string>
+    <string name="sketch_mode_move">Przesuwaj auta</string>
+    <string name="sketch_mode_draw">Rysuj strzałkę</string>
+    <string name="sketch_rotate_a">Obróć A</string>
+    <string name="sketch_rotate_b">Obróć B</string>
+    <string name="sketch_undo">Cofnij</string>
+    <string name="sketch_reset">Reset</string>
+    <string name="sketch_legend">A (czerwony) = Sprawca · B (zielony) = Poszkodowany</string>
+    <string name="sketch_embedded_note">Szkic automatycznie trafi do punktu 5 wygenerowanego oświadczenia PDF A4.</string>
+
+    <!-- More Screen -->
+    <string name="more_title">Więcej i mój profil</string>
+    <string name="more_profile_title">Mój profil kierowcy i auta</string>
+    <string name="more_profile_hint">Zapisany offline — wstawisz go 1 kliknięciem w oświadczeniu.</string>
+    <string name="more_profile_save">Zapisz profil</string>
+    <string name="more_profile_saved">Profil zapisany offline.</string>
+    <string name="more_appearance">Wygląd</string>
+    <string name="theme_system">Systemowy</string>
+    <string name="theme_dark">Ciemny</string>
+    <string name="theme_light">Jasny</string>
+    <string name="more_text_size">Rozmiar tekstu</string>
+    <string name="text_size_standard">Standardowy</string>
+    <string name="text_size_large">Powiększony</string>
+    <string name="more_language">Język aplikacji</string>
+    <string name="lang_system">Systemowy</string>
+    <string name="lang_pl">Polski</string>
+    <string name="lang_en">English</string>
+    <string name="dynox_promo_tag">Ekosystem Dynox</string>
+    <string name="dynox_promo_cta_open">Otwórz Dynox</string>
+    <string name="dynox_promo_cta_install">Pobierz Dynox w Google Play</string>
+    <string name="more_dynox_title">Sprawdź błędy w aucie po kolizji</string>
+    <string name="more_dynox_body">Odczytaj błędy airbagów, ABS, czujników i ECU przez adapter ELM327 w aplikacji Dynox OBD2 Scanner.</string>
+    <string name="more_apps_title">Nasze aplikacje Dynox</string>
+    <string name="more_offline_title">100% Offline i zero uprawnień</string>
+    <string name="more_offline_body">Twój profil, odczyt OCR, szkic i pliki PDF zostają wyłącznie na Twoim telefonie. Zero kont, zero reklam, zero trackerów.</string>
+    <string name="more_privacy_policy">Polityka prywatności</string>
+    <string name="more_disclaimer_title">Informacja prawna</string>
+    <string name="more_disclaimer_body">Wzory oświadczeń mają charakter pomocniczy i nie zastępują porady prawnej. W razie obrażeń lub sporu wezwij 112.</string>
+    <string name="more_version">Wersja %1$s · Narzędzia offline</string>
+</resources>

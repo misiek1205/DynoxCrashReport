@@ -1,0 +1,13 @@
+Dynox Unfallbericht PDF ist ein einfacher, werbefreier Helfer für Verkehrsunfälle – 100 % offline, ohne Konto und ohne unnötige Berechtigungen.
+
+Funktionen:
+• SOS 112 – direkter Notruf-Shortcut und übersichtliche 6-Schritte-Checkliste für die Unfallstelle (Warndreieck, Fotos, Link zur UFG-Prüfung).
+• A4-Unfallbericht als PDF – Vorlagen in PL, zweisprachig PL / DE und PL / EN. Mit einem Tipp erstellen, ansehen oder teilen.
+• Offline-Dokumenten-OCR – Kennzeichen, FIN (VIN), Versicherer, Policennummer und Ablaufdatum direkt auf dem Gerät aus Fahrzeugschein oder Police auslesen.
+• Unfallskizze im PDF – Straße wählen (Gerade, Kreuzung, Kreisverkehr, Parkplatz), Fahrzeuge A und B platzieren/drehen und Pfeile zeichnen. Direkt als Vektorgrafik im PDF eingebettet.
+• Mein Fahrer- & Fahrzeugprofil – eigene Daten einmal speichern und mit einem Tipp als Geschädigter (B) einfügen.
+• Datenschutz – keine Werbung, kein Tracking, keine INTERNET-Berechtigung.
+
+Hinweis: Das PDF dient als praktische Mustervorlage und ersetzt keine Rechtsberatung. Bei Verletzten oder Streitigkeiten immer die 112 rufen.
+
+Teil des Dynox / AutoAI Labs Ökosystems.

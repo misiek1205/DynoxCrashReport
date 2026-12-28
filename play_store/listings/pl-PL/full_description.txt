@@ -1,0 +1,13 @@
+Dynox Stłuczka & Oświadczenie PDF to prosta, szybka aplikacja na sytuację kolizji drogowej — działa w 100% offline, bez reklam, bez konta i bez zbędnych uprawnień.
+
+Najważniejsze funkcje:
+• Tryb SOS 112 – przycisk szybkiego wybierania numeru alarmowego oraz czytelna checklista 6 kroków na miejscu zdarzenia (trójkąt, zdjęcia, weryfikacja OC w bazie UFG).
+• Oświadczenie sprawcy kolizji w PDF A4 – gotowe szablony PL, dwujęzyczny PL / DE oraz PL / EN. Jednym kliknięciem wygenerujesz, otworzysz lub udostępnisz estetyczny plik PDF do podpisu.
+• Skan dokumentów offline (OCR) – sfotografuj lub wybierz z galerii dowód rejestracyjny albo polisę OC, a aplikacja lokalnie rozpozna numer rejestracyjny, VIN, ubezpieczyciela, numer polisy i datę ważności.
+• Szkic sytuacyjny w PDF – wybierz układ drogi (prosta, skrzyżowanie, rondo, parking), ustaw i obróć pojazdy A i B, dorysuj strzałkę toru jazdy. Szkic trafia jako wektorowa grafika bezpośrednio do pliku PDF.
+• Mój profil kierowcy i auta – zapisz swoje dane raz w zakładce Więcej i wstawiaj je jednym kliknięciem jako Poszkodowany (B).
+• Prywatność i lekkość – zero reklam, zero logowania, zero dostępu do internetu (wymaga wyłącznie lokalnego zapisu i udostępniania PDF oraz systemowego aparatu/galerii).
+
+Uwaga prawna: wygenerowany dokument PDF stanowi pomocniczy wzór oświadczenia sprawcy kolizji i nie zastępuje porady prawnej ani decyzji policji/ubezpieczyciela. W razie osób rannych lub sporu zawsze wezwij policję (112).
+
+Aplikacja jest częścią ekosystemu Dynox / AutoAI Labs.

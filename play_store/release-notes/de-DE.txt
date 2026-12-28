@@ -1,0 +1,6 @@
+Erste Version von Dynox Unfallbericht PDF:
+• SOS 112 & 6-Schritte-Checkliste am Unfallort
+• Druckfertiger A4-Unfallbericht (PL, PL / DE, PL / EN)
+• Offline-OCR-Scan für Fahrzeugschein und Police
+• Vektor-Unfallskizze direkt im PDF eingebettet
+• Gespeichertes Fahrer- & Fahrzeugprofil (1-Tipp)

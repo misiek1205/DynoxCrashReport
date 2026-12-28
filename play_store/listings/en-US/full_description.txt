@@ -1,0 +1,13 @@
+Dynox Crash Report & PDF is a calm, simple road collision companion built to work 100% offline — no ads, no accounts, and zero runtime permissions.
+
+Key features:
+• SOS 112 mode – instant 112 dial shortcut and a clear 6-step on-scene checklist (warning triangle, photos, quick link to verify Polish OC coverage in UFG).
+• A4 Accident Statement PDF – ready templates in PL, bilingual PL / DE, and bilingual PL / EN. Generate, preview, or share a clean printable PDF ready for signatures.
+• Offline document OCR – take a photo or pick an image of a registration card or insurance policy; ML Kit parses license plate, VIN, insurer, policy number, and expiry date completely on-device.
+• Interactive collision sketch – pick road layout (straight, crossroads, roundabout, parking), drag and rotate vehicles A & B, and draw movement arrows. Embedded as crisp vector graphics in the PDF.
+• My driver & car profile – save your own details once and apply them with 1 tap as Party B (injured party).
+• Privacy-first – zero ads, zero tracking, zero INTERNET permission. Data stays on your device.
+
+Legal disclaimer: generated PDF statements are a practical template and do not constitute legal advice. Always call emergency services (112) if anyone is injured or fault is disputed.
+
+Part of the Dynox / AutoAI Labs automotive toolkit.
