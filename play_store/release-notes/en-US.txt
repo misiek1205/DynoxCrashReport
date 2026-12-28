@@ -1,0 +1,6 @@
+Initial release of Dynox Crash Report & PDF:
+• SOS 112 shortcut & 6-step on-scene checklist
+• Printable A4 accident statement PDF (PL, PL / DE, PL / EN)
+• On-device offline OCR scan for registration & insurance cards
+• Vector collision sketch embedded directly into the PDF
+• Saved driver & vehicle profile with 1-tap apply

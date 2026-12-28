@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dynox Unfallbericht PDF</string>
+    <string name="nav_sos">SOS</string>
+    <string name="nav_statement">Bericht</string>
+    <string name="nav_sketch">Skizze</string>
+    <string name="nav_more">Mehr</string>
+
+    <!-- SOS Screen -->
+    <string name="sos_title">Unfall-SOS</string>
+    <string name="sos_subtitle">Ruhe bewahren — Offline-Anleitung Schritt für Schritt</string>
+    <string name="sos_emergency_title">Verletzte oder Schuldfrage unklar?</string>
+    <string name="sos_emergency_body">Keinen Bericht unterschreiben. Unfallstelle sichern und sofort 112 rufen.</string>
+    <string name="sos_dial_112">112 anrufen</string>
+    <string name="sos_numbers_line">EU: 112 · DE: 110 Polizei / 112 Feuerwehr &amp; Rettung · PL: 997/998/999</string>
+    <string name="sos_checklist_title">Checkliste (%1$d / %2$d)</string>
+    <string name="sos_check_ufg">Haftpflicht prüfen (UFG PL)</string>
+    <string name="sos_go_statement">PDF-Bericht ausfüllen</string>
+
+    <!-- Statement Screen -->
+    <string name="stmt_title">Unfallbericht PDF</string>
+    <string name="stmt_subtitle">Fertiges A4-PDF (PL, PL/DE, PL/EN) — 100% offline</string>
+    <string name="stmt_sample">Beispiel</string>
+    <string name="stmt_clear">Leeren</string>
+    <string name="stmt_clear_title">Entwurf leeren?</string>
+    <string name="stmt_clear_body">Alle eingegebenen Fahrer-, Fahrzeug- und Schadensdaten werden gelöscht.</string>
+    <string name="stmt_confirm_clear">Leeren</string>
+    <string name="stmt_cancel">Abbrechen</string>
+    <string name="stmt_scene_title">Datum, Uhrzeit &amp; Ort</string>
+    <string name="stmt_date">Datum (JJJJ-MM-TT)</string>
+    <string name="stmt_time">Uhrzeit (HH:mm)</string>
+    <string name="stmt_location">Ort (Stadt, Straße, Spur)</string>
+    <string name="stmt_culprit_title">Unfallverursacher (Fahrzeug A)</string>
+    <string name="stmt_victim_title">Geschädigter (Fahrzeug B)</string>
+    <string name="stmt_scan_doc">Police / Schein scannen</string>
+    <string name="stmt_scan_camera">Kamera</string>
+    <string name="stmt_scan_gallery">Galerie</string>
+    <string name="stmt_scanning">Dokument offline lesen…</string>
+    <string name="stmt_scan_found">%1$d Felder offline ausgefüllt — bitte prüfen.</string>
+    <string name="stmt_scan_none">Keine Daten erkannt. Besseres Licht nutzen oder manuell eingeben.</string>
+    <string name="stmt_apply_profile">Mein Profil einfügen</string>
+    <string name="stmt_full_name">Vor- und Nachname</string>
+    <string name="stmt_phone">Telefon</string>
+    <string name="stmt_address">Anschrift</string>
+    <string name="stmt_license">Führerschein / Ausweis-Nr.</string>
+    <string name="stmt_vehicle">Fahrzeug (Marke &amp; Modell)</string>
+    <string name="stmt_plate">Kennzeichen</string>
+    <string name="stmt_vin">FIN (optional)</string>
+    <string name="stmt_insurer">Versicherung</string>
+    <string name="stmt_policy">Versicherungsnummer</string>
+    <string name="stmt_policy_valid">Gültig bis</string>
+    <string name="stmt_damage_title">Schäden &amp; Hergang</string>
+    <string name="stmt_circumstances">Unfallhergang beschreiben</string>
+    <string name="stmt_witness_name">Zeuge — Name (optional)</string>
+    <string name="stmt_witness_phone">Telefon Zeuge (optional)</string>
+    <string name="stmt_police_called">Polizei gerufen</string>
+    <string name="stmt_export_pdf">A4-PDF-Bericht erstellen</string>
+    <string name="stmt_open_pdf">PDF öffnen</string>
+    <string name="stmt_share_pdf">PDF teilen</string>
+    <string name="stmt_pdf_ok">PDF bereit: %1$s</string>
+    <string name="stmt_pdf_err">PDF konnte nicht erstellt werden.</string>
+
+    <!-- Sketch Screen -->
+    <string name="sketch_title">Unfallskizze</string>
+    <string name="sketch_subtitle">Autos A/B verschieben oder Pfeile zeichnen</string>
+    <string name="sketch_mode_move">Autos bewegen</string>
+    <string name="sketch_mode_draw">Pfeil zeichnen</string>
+    <string name="sketch_rotate_a">A drehen</string>
+    <string name="sketch_rotate_b">B drehen</string>
+    <string name="sketch_undo">Rückgängig</string>
+    <string name="sketch_reset">Reset</string>
+    <string name="sketch_legend">A (rot) = Verursacher · B (grün) = Geschädigter</string>
+    <string name="sketch_embedded_note">Diese Skizze wird automatisch in Abschnitt 5 des A4-PDFs eingefügt.</string>
+
+    <!-- More Screen -->
+    <string name="more_title">Mehr &amp; Profil</string>
+    <string name="more_profile_title">Mein Fahrer- &amp; Fahrzeugprofil</string>
+    <string name="more_profile_hint">Offline gespeichert für 1-Klick-Übernahme.</string>
+    <string name="more_profile_save">Profil speichern</string>
+    <string name="more_profile_saved">Profil offline gespeichert.</string>
+    <string name="more_appearance">Design</string>
+    <string name="theme_system">System</string>
+    <string name="theme_dark">Dunkel</string>
+    <string name="theme_light">Hell</string>
+    <string name="more_text_size">Schriftgröße</string>
+    <string name="text_size_standard">Standard</string>
+    <string name="text_size_large">Groß</string>
+    <string name="more_language">Sprache</string>
+    <string name="lang_system">System</string>
+    <string name="lang_pl">Polski</string>
+    <string name="lang_en">English</string>
+    <string name="dynox_promo_tag">Dynox Ökosystem</string>
+    <string name="dynox_promo_cta_open">Dynox öffnen</string>
+    <string name="dynox_promo_cta_install">Dynox bei Google Play holen</string>
+    <string name="more_dynox_title">Fehlercodes nach einem Unfall prüfen</string>
+    <string name="more_dynox_body">Airbag-, ABS- und ECU-Fehlercodes live mit ELM327-Adapter in Dynox OBD2 Scanner auslesen.</string>
+    <string name="more_apps_title">Unsere Dynox-Apps</string>
+    <string name="more_offline_title">100% Offline &amp; ohne Berechtigungen</string>
+    <string name="more_offline_body">Profil, OCR-Ergebnisse, Skizze und PDF bleiben lokal auf dem Gerät. Ohne Konto, Werbung oder Tracker.</string>
+    <string name="more_privacy_policy">Datenschutzerklärung</string>
+    <string name="more_disclaimer_title">Rechtlicher Hinweis</string>
+    <string name="more_disclaimer_body">Vorlagen dienen als Orientierungshilfe und ersetzen keine Rechtsberatung. Bei Verletzten 112 rufen.</string>
+    <string name="more_version">Version %1$s · Offline-Tool</string>
+</resources>

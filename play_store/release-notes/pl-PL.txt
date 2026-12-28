@@ -1,0 +1,6 @@
+Pierwsze wydanie Dynox Stłuczka & Oświadczenie PDF:
+• Tryb SOS 112 i checklista 6 kroków na miejscu kolizji
+• Oświadczenie sprawcy PDF A4 (szablony PL, PL / DE, PL / EN)
+• Skan dowodu rejestracyjnego i polisy OC offline (ML Kit OCR)
+• Szkic sytuacyjny z pojazdami A/B wklejany wektorowo do PDF
+• Mój profil kierowcy i auta (wstawianie jednym kliknięciem)
