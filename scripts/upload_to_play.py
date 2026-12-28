@@ -173,14 +173,17 @@ def sync_phone_screenshots(
 ) -> int:
     if not screenshots_dir.is_dir():
         return 0
-    png_files = sorted(screenshots_dir.glob("*.png"))[:MAX_PHONE_SCREENSHOTS]
-    if not png_files:
-        return 0
+    fallback_pngs = sorted(screenshots_dir.glob("*.png"))[:MAX_PHONE_SCREENSHOTS]
 
     from googleapiclient.http import MediaFileUpload
 
     uploaded = 0
     for lang in locales:
+        locale_dir = screenshots_dir / lang
+        locale_pngs = sorted(locale_dir.glob("*.png"))[:MAX_PHONE_SCREENSHOTS] if locale_dir.is_dir() else []
+        png_files = locale_pngs if locale_pngs else fallback_pngs
+        if not png_files:
+            continue
         service.edits().images().deleteall(
             packageName=package_name,
             editId=edit_id,
